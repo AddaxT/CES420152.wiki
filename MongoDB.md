@@ -1,1 +1,2 @@
 * [Instalación](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
+* Comandos
