@@ -6,6 +6,10 @@
 
     `"<directorio instalación>\mongo.exe"`
 
-* Importar datos de una colección
+* Importar datos a una colección (solo creación)
 
    `"<directorio instalación>\mongoimport.exe" --db ces4 --collection zips --file "<ruta al archivo>"`
+
+* Importar datos a una colección (creando o actualizando)
+
+   `"<directorio instalación>\mongoimport.exe" --upsert --db ces4 --collection zips --file "<ruta al archivo>"`
